@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-ronigrv-the-funniest-gym-excuse-59c7324c ("The funniest gym excuse", $2, free, deadline 2 Dec 2026 01:45 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 200 characters.
+
+Entry (119 chars): "My gym bag is packed, my shoes are tied, and then the couch swallowed my keys. I am staying to negotiate their release."
+
+Approach: setup promises a gym trip (bag packed, shoes tied); the couch interrupts with a specific, believable theft (swallowed the keys); second beat is the negotiation. Drafted 4 candidates, judged by gpt-6.1-sol as harsh critic: winner A, draft score 43/100 (honest: the first "couch filed a formal complaint" version used exhausted legal personification; fix applied — grounded the reversal in the keys being swallowed).
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate, writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (2 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
